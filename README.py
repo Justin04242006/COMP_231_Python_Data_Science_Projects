@@ -39,8 +39,7 @@ Created on Thu Oct 29 13:30:49 2026
 #3) A visualization of monthly fluctuations in avocado sales price for Chicago, Los Angeles, Miami/Ft. Lauderdale, and Boston
 #4) A visualization of the preference for "conventional" versus "organic" avocados among the five cities with the highest total avocado sales, displaying the proportion of sales for each type of avocado in these five cities over the years
 
-
-
+#The avocado dataset contains five variables: the date, the average price of avocados on that day, the number of avocados sold, the type of avocado sold (conventional or organic), and the city where the sales took place.
 
 
 
